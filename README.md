@@ -6,6 +6,13 @@ Ward-Beck Systems sub-assembly SA14-120. A circuit-board assembly used inside mo
 
 [M490M](https://wardbecksystems.github.io/WBSps.ca/PAGES/M490M.html) · [M490N](https://wardbecksystems.github.io/WBSps.ca/PAGES/M490N.html)
 
+| Folder | What is in it |
+|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
+| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
+| [MANUALS/](MANUALS/) | parts lists, manual pages |
+| [OCR/](OCR/) | the note of every file |
+
 ## Variants
 
 Drawing numbers read `14-120-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
